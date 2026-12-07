@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="wdith=device-wdith, intitial-scale=1.0">
+    <title>Cadastro de produto</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header>
+        <h1>Cadastro de produto</h1>
+    </header>
+    <main>
+        <form>
+            <fieldset>
+                <div>
+                    <label for="Nome do produto">Nome do produto</label><br>
+                    <input type="text" id="nome do produto" placeholder="Ex.: Caderno universitário" required><br><br>
+
+                    <label for="Categoria">Categoria</label><br>
+                    <select id="categoria" name="categoria">
+
+                        <option value="">Selecione uma categoria</option>
+                        <option value="informatica">Informática</option>
+                        <option value="eletronicos">Eletrônicos</option>
+                        <option value="alimentos">Alimentos</option>
+                        <option value="limpeza">Limpeza</option>
+                        <option value="outros">Outros</option>
+
+                    </select><br><br>
+
+                    <label for="Preço">Preço (R$)</label><br>
+                    <input type="number" min="0" step="0.1" id="preco" required><br><br>
+
+                    <label for="Quantidade">Quantidade em estoque</label><br>
+                    <input type="number" min="0" id="quantidade-em-estoque" required><br><br>
+
+                    <label for="Descrição">Descrição (opcional)</label><br>
+                    <input type="text" id="descricao"><br><br>
+
+                    <button type="submit">Cadastrar produto</button>
+                </div>
+            </fieldset>
+        </form>
+    </main>
+</body>
+
+</html>
